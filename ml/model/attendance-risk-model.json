@@ -1,0 +1,43 @@
+{
+  "version": "1.0.0",
+  "architecture": "logistic_regression",
+  "seed": 42,
+  "hyperparameters": {
+    "epochs": 350,
+    "lr": 0.08,
+    "l2": 0.05
+  },
+  "featureNames": [
+    "recentAttendanceRate",
+    "consecutiveAbsences",
+    "isEarlyMorning",
+    "recentLateRate"
+  ],
+  "featureLabels": [
+    "taux de présence récent faible",
+    "absences consécutives récentes",
+    "créneau matinal (08h-10h)",
+    "taux de retards récents"
+  ],
+  "scaler": {
+    "mean": [
+      0.6956666666666657,
+      0.7483333333333333,
+      0.3383333333333333,
+      0.1986916666666667
+    ],
+    "std": [
+      0.26043883905609977,
+      1.0785780247879784,
+      0.47314256719184405,
+      0.15054137282008395
+    ]
+  },
+  "weights": [
+    -0.573792,
+    0.616712,
+    0.240533,
+    0.212073
+  ],
+  "bias": -0.420925
+}

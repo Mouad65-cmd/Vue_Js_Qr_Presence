@@ -1,0 +1,316 @@
+{
+  "generatedAt": "2026-12-20T18:02:17.318Z",
+  "splitSizes": {
+    "train": 1200,
+    "val": 400,
+    "test": 400
+  },
+  "reproducibilityDelta": {
+    "f1Diff": 0,
+    "accuracyDiff": 0
+  },
+  "testEvaluation": {
+    "logisticRegression": {
+      "threshold": 0.5,
+      "confusionMatrix": {
+        "tp": 105,
+        "fp": 23,
+        "fn": 66,
+        "tn": 206
+      },
+      "accuracy": 0.7775,
+      "balancedAccuracy": 0.7568,
+      "precision": 0.8203,
+      "recall": 0.614,
+      "f1": 0.7023
+    },
+    "mlp4_6_1": {
+      "threshold": 0.5,
+      "confusionMatrix": {
+        "tp": 109,
+        "fp": 25,
+        "fn": 62,
+        "tn": 204
+      },
+      "accuracy": 0.7825,
+      "balancedAccuracy": 0.7641,
+      "precision": 0.8134,
+      "recall": 0.6374,
+      "f1": 0.7148
+    },
+    "baselineRule": {
+      "threshold": 0.5,
+      "confusionMatrix": {
+        "tp": 117,
+        "fp": 32,
+        "fn": 54,
+        "tn": 197
+      },
+      "accuracy": 0.785,
+      "balancedAccuracy": 0.7722,
+      "precision": 0.7852,
+      "recall": 0.6842,
+      "f1": 0.7313
+    }
+  },
+  "thresholdSweep": [
+    {
+      "threshold": 0.3,
+      "confusionMatrix": {
+        "tp": 130,
+        "fp": 68,
+        "fn": 41,
+        "tn": 161
+      },
+      "accuracy": 0.7275,
+      "balancedAccuracy": 0.7316,
+      "precision": 0.6566,
+      "recall": 0.7602,
+      "f1": 0.7046
+    },
+    {
+      "threshold": 0.4,
+      "confusionMatrix": {
+        "tp": 115,
+        "fp": 39,
+        "fn": 56,
+        "tn": 190
+      },
+      "accuracy": 0.7625,
+      "balancedAccuracy": 0.7511,
+      "precision": 0.7468,
+      "recall": 0.6725,
+      "f1": 0.7077
+    },
+    {
+      "threshold": 0.5,
+      "confusionMatrix": {
+        "tp": 105,
+        "fp": 23,
+        "fn": 66,
+        "tn": 206
+      },
+      "accuracy": 0.7775,
+      "balancedAccuracy": 0.7568,
+      "precision": 0.8203,
+      "recall": 0.614,
+      "f1": 0.7023
+    },
+    {
+      "threshold": 0.6,
+      "confusionMatrix": {
+        "tp": 90,
+        "fp": 13,
+        "fn": 81,
+        "tn": 216
+      },
+      "accuracy": 0.765,
+      "balancedAccuracy": 0.7348,
+      "precision": 0.8738,
+      "recall": 0.5263,
+      "f1": 0.6569
+    },
+    {
+      "threshold": 0.7,
+      "confusionMatrix": {
+        "tp": 76,
+        "fp": 5,
+        "fn": 95,
+        "tn": 224
+      },
+      "accuracy": 0.75,
+      "balancedAccuracy": 0.7113,
+      "precision": 0.9383,
+      "recall": 0.4444,
+      "f1": 0.6032
+    }
+  ],
+  "shiftedGeneratorEvaluation": {
+    "threshold": 0.5,
+    "confusionMatrix": {
+      "tp": 153,
+      "fp": 116,
+      "fn": 225,
+      "tn": 506
+    },
+    "accuracy": 0.659,
+    "balancedAccuracy": 0.6091,
+    "precision": 0.5688,
+    "recall": 0.4048,
+    "f1": 0.473
+  },
+  "fiveAnalyzedErrors": [
+    {
+      "id": 1307,
+      "actual": 1,
+      "predicted": 0,
+      "predictedProb": 0.234,
+      "errorType": "Faux négatif (absence manquée)",
+      "features": {
+        "recentAttendanceRate": 0.97,
+        "consecutiveAbsences": 0,
+        "isEarlyMorning": 1,
+        "recentLateRate": 0.15
+      },
+      "interpretation": "Historique rassurant mais l'étudiant a été absent (imprévu ponctuel non capté par les descripteurs)."
+    },
+    {
+      "id": 899,
+      "actual": 1,
+      "predicted": 0,
+      "predictedProb": 0.401,
+      "errorType": "Faux négatif (absence manquée)",
+      "features": {
+        "recentAttendanceRate": 0.63,
+        "consecutiveAbsences": 1,
+        "isEarlyMorning": 0,
+        "recentLateRate": 0.13
+      },
+      "interpretation": "Historique rassurant mais l'étudiant a été absent (imprévu ponctuel non capté par les descripteurs)."
+    },
+    {
+      "id": 1601,
+      "actual": 1,
+      "predicted": 0,
+      "predictedProb": 0.24,
+      "errorType": "Faux négatif (absence manquée)",
+      "features": {
+        "recentAttendanceRate": 0.91,
+        "consecutiveAbsences": 0,
+        "isEarlyMorning": 1,
+        "recentLateRate": 0.08
+      },
+      "interpretation": "Historique rassurant mais l'étudiant a été absent (imprévu ponctuel non capté par les descripteurs)."
+    },
+    {
+      "id": 1584,
+      "actual": 1,
+      "predicted": 0,
+      "predictedProb": 0.378,
+      "errorType": "Faux négatif (absence manquée)",
+      "features": {
+        "recentAttendanceRate": 0.84,
+        "consecutiveAbsences": 1,
+        "isEarlyMorning": 1,
+        "recentLateRate": 0.03
+      },
+      "interpretation": "Historique rassurant mais l'étudiant a été absent (imprévu ponctuel non capté par les descripteurs)."
+    },
+    {
+      "id": 888,
+      "actual": 1,
+      "predicted": 0,
+      "predictedProb": 0.345,
+      "errorType": "Faux négatif (absence manquée)",
+      "features": {
+        "recentAttendanceRate": 0.77,
+        "consecutiveAbsences": 1,
+        "isEarlyMorning": 0,
+        "recentLateRate": 0.18
+      },
+      "interpretation": "Historique rassurant mais l'étudiant a été absent (imprévu ponctuel non capté par les descripteurs)."
+    }
+  ],
+  "variabilityFiveSeeds": {
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "runs": [
+      {
+        "seed": 11,
+        "threshold": 0.5,
+        "confusionMatrix": {
+          "tp": 98,
+          "fp": 16,
+          "fn": 73,
+          "tn": 213
+        },
+        "accuracy": 0.7775,
+        "balancedAccuracy": 0.7516,
+        "precision": 0.8596,
+        "recall": 0.5731,
+        "f1": 0.6877
+      },
+      {
+        "seed": 22,
+        "threshold": 0.5,
+        "confusionMatrix": {
+          "tp": 82,
+          "fp": 27,
+          "fn": 60,
+          "tn": 231
+        },
+        "accuracy": 0.7825,
+        "balancedAccuracy": 0.7364,
+        "precision": 0.7523,
+        "recall": 0.5775,
+        "f1": 0.6534
+      },
+      {
+        "seed": 33,
+        "threshold": 0.5,
+        "confusionMatrix": {
+          "tp": 97,
+          "fp": 28,
+          "fn": 71,
+          "tn": 204
+        },
+        "accuracy": 0.7525,
+        "balancedAccuracy": 0.7283,
+        "precision": 0.776,
+        "recall": 0.5774,
+        "f1": 0.6621
+      },
+      {
+        "seed": 44,
+        "threshold": 0.5,
+        "confusionMatrix": {
+          "tp": 102,
+          "fp": 30,
+          "fn": 69,
+          "tn": 199
+        },
+        "accuracy": 0.7525,
+        "balancedAccuracy": 0.7327,
+        "precision": 0.7727,
+        "recall": 0.5965,
+        "f1": 0.6733
+      },
+      {
+        "seed": 55,
+        "threshold": 0.5,
+        "confusionMatrix": {
+          "tp": 90,
+          "fp": 27,
+          "fn": 57,
+          "tn": 226
+        },
+        "accuracy": 0.79,
+        "balancedAccuracy": 0.7528,
+        "precision": 0.7692,
+        "recall": 0.6122,
+        "f1": 0.6818
+      }
+    ],
+    "precision": {
+      "mean": 0.786,
+      "std": 0.0377
+    },
+    "recall": {
+      "mean": 0.5873,
+      "std": 0.0148
+    },
+    "f1": {
+      "mean": 0.6717,
+      "std": 0.0126
+    },
+    "accuracy": {
+      "mean": 0.771,
+      "std": 0.0156
+    }
+  }
+}

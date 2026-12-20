@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+# Hook Git pre-push (P1-Q08) : exécute les tests de logique et de contrôle d'accès avant fusion/push
+set -e
+npm run test:all

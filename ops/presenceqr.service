@@ -1,0 +1,28 @@
+[Unit]
+Description=PrésenceQR — Service local de gestion des présences (PocketBase + Vue)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=presenceqr
+Group=presenceqr
+WorkingDirectory=/opt/presenceqr
+ExecStart=/opt/presenceqr/pocketbase serve --http=0.0.0.0:8090 --dir=/opt/presenceqr/pb_data --migrationsDir=/opt/presenceqr/pb_migrations --hooksDir=/opt/presenceqr/pb_hooks --publicDir=/opt/presenceqr/pb_public
+Restart=always
+RestartSec=3
+LimitNOFILE=65536
+
+# Durcissement système (P1-D06)
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/presenceqr/pb_data
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=presenceqr
+
+[Install]
+WantedBy=multi-user.target
